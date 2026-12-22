@@ -1,31 +1,14 @@
-# Shravan Chirumula
+# Shravan Chirumula - GitHub Pages
 
-**Frontline Manager at Genpact | Team Leadership | Coaching & Training | Client Relations**
+This repository contains the source for [chirumulashravan.github.io](https://chirumulashravan.github.io/), a simple professional portfolio based on my LinkedIn profile.
 
-Hyderabad, Telangana, India · Open to Team Lead, Assistant Manager, and Operations Manager roles
+## Publishing
 
-[LinkedIn](https://www.linkedin.com/in/shravan-chirumula/) · [GitHub](https://github.com/chirumulashravan)
+For the site to use the root URL, the GitHub repository must be named `chirumulashravan.github.io`.
 
-## About
+In the repository's **Settings → Pages**, select **Deploy from a branch**, choose the `main` branch and `/ (root)` folder, then save. GitHub Pages serves `index.html` from the repository root.
 
-I’m a frontline operations leader with experience at Genpact, TP, and Justdial. My work focuses on team handling, coaching, training, and client interactions. I’m interested in helping teams deliver consistent service and build strong client relationships.
+## Profile
 
-I’m exploring Team Lead, Assistant Manager, and Operations Manager opportunities in Hyderabad, including on-site, hybrid, and remote roles.
-
-## Core strengths
-
-- Team leadership and team handling
-- Coaching and training
-- Client interactions and relations
-- Business development
-- Service performance: SLA, CSAT, and AHT
-
-## Experience
-
-- **Frontline Manager** — Genpact · March 2019–Present
-- **Online Specialist** — TP · August 2017–January 2019
-- **Process Associate** — Justdial · May 2014–August 2017
-
-## Education
-
-Joginpally BR College
+- [LinkedIn](https://www.linkedin.com/in/shravan-chirumula/)
+- [GitHub](https://github.com/chirumulashravan)
